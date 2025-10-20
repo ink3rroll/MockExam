@@ -256,7 +256,7 @@ namespace RobotCleaner
         public static void Main(string[] args)
         {
             Console.WriteLine("Initialize robot");
-            IStrategy some_strategy = new PerimeterHuggerStrategy();
+            IStrategy some_strategy = new SpiralStrategy();
 
             Map map = new Map(5, 5);
             // map.Display( 10,10);
